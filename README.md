@@ -17,8 +17,8 @@ i'm excited to breathe more life into an old project&nbsp;
 - palette toggle&nbsp;
 - projects page&nbsp;
 - description scroll bar&nbsp;
-- blog page&nbsp;
+- journal page&nbsp;
 - deploying website
 
-# adding a blog post ✍️
+# adding a journal post ✍️
 copy `posts/_template.html` and follow the steps at the top of that file.

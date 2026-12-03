@@ -1,17 +1,17 @@
-/* blog list page — shared styles are in base.css */
+/* journal list page — shared styles are in base.css */
 
-.blog-page {
+.journal-page {
     width: min(820px, 92vw);
     margin: 4.5rem auto 6rem;
 }
 
-.blog-head h1 {
+.journal-head h1 {
     font-size: clamp(2rem, 3.75vw, 4rem);
     letter-spacing: -0.02em;
     text-align: center;
 }
 
-.blog-head p {
+.journal-head p {
     margin-top: 1rem;
     font-size: clamp(1rem, 1.1vw, 1.75rem);
     color: var(--muted-text);
@@ -19,7 +19,7 @@
     text-align: center;
 }
 
-.blog-head .rss-link {
+.journal-head .rss-link {
     color: var(--muted-text);
     font-size: 0.9em;
     margin-left: 0.35rem;
@@ -27,50 +27,50 @@
     transition: color 0.2s ease;
 }
 
-.blog-head .rss-link:hover {
+.journal-head .rss-link:hover {
     color: var(--accent);
 }
 
-.blog-list {
+.journal-list {
     list-style: none;
     margin-top: 2rem;
     display: grid;
     gap: 1.6rem;
 }
 
-.blog-item {
+.journal-item {
     padding-top: 0.25rem;
 }
 
-.blog-item + .blog-item {
+.journal-item + .journal-item {
     border-top: 1px solid var(--line);
     padding-top: 1.35rem;
 }
 
-.blog-meta time {
+.journal-meta time {
     display: inline-block;
     font-size: 0.95rem;
     color: var(--muted-text);
     margin-bottom: 0.35rem;
 }
 
-.blog-title {
+.journal-title {
     font-size: 1.45rem;
     font-weight: 700;
     line-height: 1.15;
 }
 
-.blog-link {
+.journal-link {
     text-decoration: underline;
     color: var(--text);
     transition: color 0.2s ease;
 }
 
-.blog-link:hover {
+.journal-link:hover {
     color: var(--accent);
 }
 
-.blog-excerpt {
+.journal-excerpt {
     margin-top: 0.6rem;
     line-height: 1.55;
     opacity: 0.95;
@@ -78,7 +78,7 @@
 }
 
 @media (max-width: 720px) {
-    .blog-page {
+    .journal-page {
         margin: 2.5rem auto 0;
     }
 }
