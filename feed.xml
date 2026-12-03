@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>david lim's blog</title>
+    <link>https://davidhopelim.com/blog.html</link>
+    <description>small thoughts i want to remember.</description>
+    <language>en-us</language>
+    <atom:link href="https://davidhopelim.com/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <!-- newest post goes at the top. copy an <item> block for each new post. -->
+    <item>
+      <title>greatness</title>
+      <link>https://davidhopelim.com/posts/greatness.html</link>
+      <guid>https://davidhopelim.com/posts/greatness.html</guid>
+      <pubDate>Sun, 22 Feb 2026 12:00:00 -0600</pubDate>
+      <description>a short thought on the time needed to reach greatness</description>
+    </item>
+  </channel>
+</rss>
