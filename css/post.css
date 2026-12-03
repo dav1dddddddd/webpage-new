@@ -1,0 +1,111 @@
+/* blog post pages — every post in posts/ uses this one file.
+   Shared styles are in base.css. */
+
+.post {
+    width: min(650px, 92vw);
+    margin: 4.5rem auto 6rem;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 1.75rem;
+    text-decoration: none;
+    color: var(--muted-text);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.back-link:hover {
+    color: var(--accent);
+    transform: translateX(-2px);
+}
+
+.post-head {
+    margin-bottom: 2rem;
+}
+
+.post-meta {
+    color: var(--muted-text);
+    display: flex;
+    gap: 0.65rem;
+    align-items: center;
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+}
+
+.dot { opacity: 0.7; }
+
+.post-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+}
+
+.post-subtitle {
+    font-size: 1rem;
+    margin-top: 0.9rem;
+    color: var(--muted-text);
+    line-height: 1.45;
+    font-style: italic;
+}
+
+.post-body p,
+.post-body blockquote,
+.post-body ul {
+    font-size: clamp(1rem, 1vw, 1.75rem);
+    max-width: 70ch;
+}
+
+.post-body p {
+    line-height: 1.75;
+    margin: 1.05rem 0;
+}
+
+.post-body strong {
+    text-decoration: underline;
+}
+
+.post-body a,
+.post-body a:visited {
+    color: var(--link);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.post-body a:hover {
+    color: var(--link-hover);
+}
+
+.post-body ul {
+    margin: 0.75rem 0 1.25rem 1.25rem;
+    line-height: 1.8;
+}
+
+.post-body blockquote {
+    margin: 1.25rem 0;
+    padding-left: 1rem;
+    border-left: 3px solid var(--line);
+    color: var(--muted-text);
+    line-height: 1.7;
+}
+
+.post-body hr {
+    border: none;
+    height: 1px;
+    background: var(--line);
+    margin: 2rem 0 1.25rem;
+}
+
+.post-end {
+    color: var(--muted-text);
+}
+
+@media (max-width: 720px) {
+    .post {
+        margin: 2.5rem auto 0;
+    }
+
+    .post-body p,
+    .post-body blockquote {
+        font-size: 1.05rem;
+    }
+}

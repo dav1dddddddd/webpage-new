@@ -1,77 +1,92 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="david lim's personal website">
-    <link rel="icon" href="assets/logo.png" type="image/png">
-    <link rel="stylesheet" href="css/index.css">
-    <script src="https://kit.fontawesome.com/707024b310.js" crossorigin="anonymous"></script>
     <title>home • david lim</title>
-</head>
-<body>
-    <button class="palette-toggle" id="paletteToggle">
-        <i class="fa-solid fa-palette"></i>
+    <meta name="description" content="david lim — cs student at ut dallas, rock climber and cat dad.">
+    <link rel="canonical" href="https://davidhopelim.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="david lim">
+    <meta property="og:title" content="home • david lim">
+    <meta property="og:description" content="david lim — cs student at ut dallas, rock climber and cat dad.">
+    <meta property="og:url" content="https://davidhopelim.com/">
+    <meta property="og:image" content="https://davidhopelim.com/assets/profile.jpg">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="alternate" type="application/rss+xml" title="david lim's blog" href="feed.xml">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/palettes.js"></script>
+    <script src="https://kit.fontawesome.com/707024b310.js" crossorigin="anonymous"></script>
+</head><body>
+    <button class="icon-button palette-toggle" id="paletteToggle" type="button" aria-label="Choose a color palette" aria-expanded="false" aria-controls="palettePanel">
+        <i class="fa-solid fa-palette" aria-hidden="true"></i>
     </button>
-    <aside class="palette-panel" id="palettePanel">
-        <div class="palette-header">
-        </div>
+    <aside class="palette-panel" id="palettePanel" aria-label="Color palettes">
         <div class="palette-swatches" id="paletteSwatches"></div>
     </aside>
-    <button class="theme-toggle" id="themeToggle">
-        <i class="fa-solid fa-moon" id="themeIcon"></i>
-    </button>
-    <a href="mailto:contact@davidhopelim.com">
-        <button class="message" id="messageButton">
-            <i class="fa-solid fa-envelope"></i>
-        </button>
+    <a class="icon-button message" href="mailto:contact@davidhopelim.com" aria-label="Email me">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
     </a>
-    <div class="navigation-bar">
-        <nav>
-            <ul id="tab-list">
-                <li><a href="index.html">home</a></li>
-                <li><a href="projects.html">projects</a></li>
+    <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+        <i class="fa-solid fa-moon" id="themeIcon" aria-hidden="true"></i>
+    </button>
+
+    <header class="navigation-bar">
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="index.html" aria-current="page">home</a></li>
+                <li><a href="experience.html">experience</a></li>
                 <li><a href="blog.html">blog</a></li>
             </ul>
         </nav>
-    </div>
-    <img class="profile" src="assets/DSC02592.JPG">
-    <div class="desc-frame">
-        <div class="description" id="desc">
-            <div class="desc-container reveal-stagger">
-                <h1 class="reveal">hi! i'm david lim.</h1>
-                <h2 class="reveal">cs student @ utd</h2>
-                <h2 class="reveal">rock climber</h2>
-                <h2 class="reveal">cat dad</h2>
+    </header>
+
+    <main class="home">
+        <img class="profile" src="assets/profile.jpg" width="800" height="800"
+             alt="david lim smiling in a black jacket inside a grand, warmly lit train station hall">
+
+        <div class="desc-frame">
+            <div class="description" id="desc" tabindex="0" aria-label="about me">
+                <div class="desc-container reveal-stagger">
+                    <h1 class="reveal">hi! i'm david lim.</h1>
+                    <h2 class="reveal">cs student @ utd</h2>
+                    <h2 class="reveal">rock climber</h2>
+                    <h2 class="reveal">cat dad</h2>
+                </div>
+                <h3 class="reveal">i was born and raised in a small
+                town in illinois, and i'm going to
+                be graduating utd in december
+                of 2027.</h3>
+                <h3 class="reveal">i'm a problemsolver — curious
+                and always trying to learn.</h3>
+                <h3 class="reveal">but very VERY far from
+                where i want to be.</h3>
+                <h3 class="reveal">if you'd like to learn more
+                about me, check out my other
+                pages, and feel free to <a href="mailto:contact@davidhopelim.com">reach out</a> to me.</h3>
             </div>
-        <h3 class="reveal">i was born and raised in a small
-        town in illinois, and i'm going to
-        be graduating utd in december
-        of 2027.</h3>
-        <br><br>
-        <h3 class="reveal">i'm a problemsolver — curious
-        and always trying to learn.</h3>
-        <br><br>
-        <h3 class="reveal">but very VERY far from
-        where i want to be.</h3>
-        <br><br>
-        <h3 class="reveal">if you'd like to learn more
-        about me, check out my other
-        pages, and feel free to <a href="mailto:contact@davidhopelim.com">reach out</a> to me.</h3>
-    </div>
-    <div class="scroll">
-        <div class="track" id="track"></div>
-        <div class="bar" id="bar"></div>
-    </div>
-    </div>
-    <div class="social-buttons">
+            <div class="scroll" aria-hidden="true">
+                <div class="track" id="track"></div>
+                <div class="bar" id="bar"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="social-buttons">
         <ul>
-            <li><a href="https://www.linkedin.com/in/david-lim-cs" target="_blank">linkedin</a></li>
-            <i class="fa-brands fa-buffer"></i>
-            <li><a href="https://github.com/dav1dddddddd" target="_blank">github</a></li>
-            <i class="fa-brands fa-buffer"></i>
-            <li><a href="https://www.instagram.com/davldlim" target="_blank">instagram</a></li>
+            <li class="social-linkedin"><a href="https://www.linkedin.com/in/david-lim-cs" target="_blank" rel="noopener">linkedin</a></li>
+            <li class="divider" aria-hidden="true"><i class="fa-brands fa-buffer"></i></li>
+            <li class="social-github"><a href="https://github.com/dav1dddddddd" target="_blank" rel="noopener">github</a></li>
+            <li class="divider" aria-hidden="true"><i class="fa-brands fa-buffer"></i></li>
+            <li class="social-instagram"><a href="https://www.instagram.com/davldlim" target="_blank" rel="noopener">instagram</a></li>
         </ul>
-    </div>
+    </footer>
+
     <script src="js/theme.js"></script>
     <script src="js/scroll.js"></script>
 </body>

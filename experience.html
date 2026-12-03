@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>experience • david lim</title>
+    <meta name="description" content="david lim's work experience and projects.">
+    <link rel="canonical" href="https://davidhopelim.com/experience.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="david lim">
+    <meta property="og:title" content="experience • david lim">
+    <meta property="og:description" content="david lim's work experience and projects.">
+    <meta property="og:url" content="https://davidhopelim.com/experience.html">
+    <meta property="og:image" content="https://davidhopelim.com/assets/profile.jpg">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="alternate" type="application/rss+xml" title="david lim's blog" href="feed.xml">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <script src="js/palettes.js"></script>
+    <script src="https://kit.fontawesome.com/707024b310.js" crossorigin="anonymous"></script>
+</head><body>
+    <button class="icon-button palette-toggle" id="paletteToggle" type="button" aria-label="Choose a color palette" aria-expanded="false" aria-controls="palettePanel">
+        <i class="fa-solid fa-palette" aria-hidden="true"></i>
+    </button>
+    <aside class="palette-panel" id="palettePanel" aria-label="Color palettes">
+        <div class="palette-swatches" id="paletteSwatches"></div>
+    </aside>
+    <a class="icon-button message" href="mailto:contact@davidhopelim.com" aria-label="Email me">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+    </a>
+    <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+        <i class="fa-solid fa-moon" id="themeIcon" aria-hidden="true"></i>
+    </button>
+
+    <header class="navigation-bar">
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="experience.html" aria-current="page">experience</a></li>
+                <li><a href="blog.html">blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="projects">
+        <header class="projects-header reveal">
+            <h1>experience</h1>
+            <p>where i've worked and what i've built.</p>
+            <nav class="jump" aria-label="On this page">
+                <a href="#work">work</a>
+                <span aria-hidden="true">·</span>
+                <a href="#projects">projects</a>
+            </nav>
+        </header>
+
+        <section class="section" id="work" aria-labelledby="work-title">
+            <h2 class="section-title reveal" id="work-title">work</h2>
+            <!-- new job here -->
+            <ol class="timeline reveal-stagger">
+            <li class="job reveal">
+                <div class="job-head">
+                    <div>
+                        <h3 class="job-company"><a href="https://www.learfield.com/what-we-do/" target="_blank" rel="noopener">LEARFIELD <span aria-hidden="true">↗</span></a></h3>
+                        <p class="job-role">DevOps Intern</p>
+                    </div>
+                    <div class="job-when">
+                        <time datetime="2026-06">Jun 2026 – Aug 2026</time>
+                        <span>Dallas, TX</span>
+                    </div>
+                </div>
+                <ul class="job-points">
+                        <li>Built CI/CD pipelines that deploy app services to development, staging and production across multiple projects.</li>
+                        <li>Moved app-security pipelines from Azure-hosted to self-hosted agents, cutting pipeline runtimes by up to 64% and freeing agent capacity for CI/CD.</li>
+                        <li>Rolled out GitHub Advanced Security and Mend (SAST/SCA scanning) across every Azure DevOps project, surfacing 3,000+ security vulnerabilities.</li>
+                        <li>Helped deploy and troubleshoot a company-wide security compliance dashboard that aggregates vulnerability findings.</li>
+                </ul>
+                <div class="project-tags"><span>Azure DevOps</span><span>Azure</span><span>CI/CD</span><span>GitHub Advanced Security</span><span>Mend</span><span>SAST / SCA</span></div>
+            </li>
+            <li class="job reveal">
+                <div class="job-head">
+                    <div>
+                        <h3 class="job-company">RevIQ</h3>
+                        <p class="job-role">Software Engineer</p>
+                    </div>
+                    <div class="job-when">
+                        <time datetime="2025-08">Aug 2025 – Nov 2025</time>
+                        <span>Las Vegas, NV</span>
+                    </div>
+                </div>
+                <ul class="job-points">
+                        <li>Developed and maintained SSP adapters in Python that pull data from company-specific APIs through an HTTP service API, using headers and query parameters.</li>
+                </ul>
+                <div class="project-tags"><span>Python</span><span>HTTP APIs</span><span>Virtual environments</span></div>
+            </li>
+            </ol>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
+            <h2 class="section-title reveal" id="projects-title">projects</h2>
+            <div class="projects-grid reveal-stagger">
+            <article class="project-card reveal">
+                <div class="project-top">
+                    <h3>Diagnostic System</h3>
+                    <span class="project-year">Autonomous driving</span>
+                </div>
+                <p class="project-desc">Fault-diagnostic system for UT Dallas's Level 4 autonomous vehicle research program. A ROS2 service-call system walks the node graph to collect diagnostic statuses, with a fail-safe for critical faults that raised fault recoverability by 33%.</p>
+                <div class="project-tags">
+                    <span>ROS2</span><span>Docker</span><span>Python</span><span>C++</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/dav1dddddddd/navigator/tree/dev" target="_blank" rel="noopener">source code ↗</a>
+                </div>
+            </article>
+            <article class="project-card reveal">
+                <div class="project-top">
+                    <h3>Amazon Delivery Tracker</h3>
+                    <span class="project-year">Data structures</span>
+                </div>
+                <p class="project-desc">Coordinate-based delivery tracker built on linked lists, binary search trees and graphs, with a custom hash table (chaining + rehashing) for fast vertex lookups during route validation.</p>
+                <div class="project-tags">
+                    <span>Java</span><span>Graphs</span><span>BSTs</span><span>Hash tables</span>
+                </div>
+                <div class="project-links">
+                    <a href="mailto:contact@davidhopelim.com?subject=Amazon%20Delivery%20Tracker">ask me about it ↗</a>
+                </div>
+            </article>
+            <article class="project-card reveal">
+                <div class="project-top">
+                    <h3>Personal Website</h3>
+                    <span class="project-year">Web</span>
+                </div>
+                <p class="project-desc">A revamped version of my old website. Simpler. Friendlier. Better.</p>
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/dav1dddddddd/webpage-new" target="_blank" rel="noopener">source code ↗</a>
+                </div>
+            </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="social-buttons">
+        <ul>
+            <li class="social-linkedin"><a href="https://www.linkedin.com/in/david-lim-cs" target="_blank" rel="noopener">linkedin</a></li>
+            <li class="divider" aria-hidden="true"><i class="fa-brands fa-buffer"></i></li>
+            <li class="social-github"><a href="https://github.com/dav1dddddddd" target="_blank" rel="noopener">github</a></li>
+            <li class="divider" aria-hidden="true"><i class="fa-brands fa-buffer"></i></li>
+            <li class="social-instagram"><a href="https://www.instagram.com/davldlim" target="_blank" rel="noopener">instagram</a></li>
+        </ul>
+    </footer>
+
+    <script src="js/theme.js"></script>
+</body>
+</html>

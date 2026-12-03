@@ -1,128 +1,132 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="david lim blog post">
-  <link rel="icon" href="../assets/logo.png" type="image/png">
-  <link rel="stylesheet" href="../css/posts/greatness.css">
-  <script src="https://kit.fontawesome.com/707024b310.js" crossorigin="anonymous"></script>
-  <title>post • david lim</title>
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>greatness • david lim</title>
+    <meta name="description" content="a short thought on the time needed to reach greatness">
+    <link rel="canonical" href="https://davidhopelim.com/posts/greatness.html">
 
-<body>
-  <button class="palette-toggle" id="paletteToggle" aria-label="Open palette">
-    <i class="fa-solid fa-palette"></i>
-  </button>
-
-  <aside class="palette-panel" id="palettePanel" aria-label="Palette panel">
-    <div class="palette-header">
-    </div>
-    <div class="palette-swatches" id="paletteSwatches"></div>
-  </aside>
-
-  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-    <i class="fa-solid fa-moon" id="themeIcon"></i>
-  </button>
-
-  <a href="mailto:contact@davidhopelim.com">
-    <button class="message" id="messageButton" aria-label="Message">
-      <i class="fa-solid fa-envelope"></i>
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="david lim">
+    <meta property="og:title" content="greatness">
+    <meta property="og:description" content="a short thought on the time needed to reach greatness">
+    <meta property="og:url" content="https://davidhopelim.com/posts/greatness.html">
+    <meta property="og:image" content="https://davidhopelim.com/assets/profile.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2026-02-22">
+    <link rel="icon" href="../assets/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+    <link rel="alternate" type="application/rss+xml" title="david lim's blog" href="../feed.xml">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/post.css">
+    <script src="../js/palettes.js"></script>
+    <script src="https://kit.fontawesome.com/707024b310.js" crossorigin="anonymous"></script>
+</head><body>
+    <button class="icon-button palette-toggle" id="paletteToggle" type="button" aria-label="Choose a color palette" aria-expanded="false" aria-controls="palettePanel">
+        <i class="fa-solid fa-palette" aria-hidden="true"></i>
     </button>
-  </a>
+    <aside class="palette-panel" id="palettePanel" aria-label="Color palettes">
+        <div class="palette-swatches" id="paletteSwatches"></div>
+    </aside>
+    <a class="icon-button message" href="mailto:contact@davidhopelim.com" aria-label="Email me">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+    </a>
+    <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+        <i class="fa-solid fa-moon" id="themeIcon" aria-hidden="true"></i>
+    </button>
 
-  <div class="navigation-bar">
-    <nav>
-      <ul id="tab-list">
-        <li><a href="../index.html">home</a></li>
-        <li><a href="../projects.html">projects</a></li>
-        <li><a href="../blog.html">blog</a></li>
-      </ul>
-    </nav>
-  </div>
-
-  <main class="post">
-    <a class="back-link reveal" href="../blog.html">← back to posts</a>
-
-    <header class="post-head reveal">
-      <div class="post-meta">
-        <time datetime="2026-02-22">Feb 22, 2026</time>
-        <span class="dot">•</span>
-        <span>3 min read</span>
-      </div>
-      <h1 class="post-title">greatness</h1>
-      <p class="post-subtitle">
-        a short thought on the time needed to reach greatness
-      </p>
+    <header class="navigation-bar">
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="../index.html">home</a></li>
+                <li><a href="../experience.html">experience</a></li>
+                <li><a href="../blog.html" aria-current="page">blog</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <article class="post-body reveal-stagger">
-      <p class="reveal">
-        in august of 2024, i committed to exploring the sport of climbing through a membership, and to
-        say the least, i've fallen in love with it. it's truly transformed me into a more disciplined and
-        motivated individual ever since i started.
-      </p>
+    <main class="post">
+        <a class="back-link reveal" href="../blog.html">← back to posts</a>
 
-      <p class="reveal">
-        through steady and quick skill progression, i quickly became ambitious and decided i wanted to be not just good, but 
-        <span>great</span>. like any other sport, my seemingly linear progression slowed just as quickly as it had
-        climbed (unintentional pun). i realized my goal would take much more time, commitment, and sacrifice than i had ever
-        expected. a google search and multiple reddit posts later, the internet would often tell me: 
-      </p>
+        <header class="post-head reveal">
+            <div class="post-meta">
+                <time datetime="2026-02-22">Feb 22, 2026</time>
+                <span class="dot" aria-hidden="true">•</span>
+                <span>3 min read</span>
+            </div>
+            <h1 class="post-title">greatness</h1>
+            <p class="post-subtitle">a short thought on the time needed to reach greatness</p>
+        </header>
 
-      <blockquote class="reveal">
-        “you can't rush greatness.”
-      </blockquote>
+        <article class="post-body reveal-stagger">
+            <p class="reveal">
+                in august of 2024, i committed to exploring the sport of climbing through a membership, and to
+                say the least, i've fallen in love with it. it's truly transformed me into a more disciplined and
+                motivated individual ever since i started.
+            </p>
 
-      <p class="reveal">
-        but i hated this idea. who decided great things ultimately take time? why should improvement be a process of waiting?
-      </p>
+            <p class="reveal">
+                through steady and quick skill progression, i quickly became ambitious and decided i wanted to be not just good, but
+                <strong>great</strong>. like any other sport, my seemingly linear progression slowed just as quickly as it had
+                climbed (unintentional pun). i realized my goal would take much more time, commitment, and sacrifice than i had ever
+                expected. a google search and multiple reddit posts later, the internet would often tell me:
+            </p>
 
-      <p class="reveal">
-        and after much thought, i realized i wasn't bothered by the time itself — it was the feeling of being told to slow down.
-        like my drive was something that made me naïve. and after even more time & thought, this conflict taught me something even more nuanced:
-      </p>
+            <blockquote class="reveal">
+                “you can't rush greatness.”
+            </blockquote>
 
-      <p class="reveal">
-        you really can't rush greatness — waiting is what strengthens you. the patience and discipline needed to listen to your body.
-        it was never about softening ambition — it was about putting yourself in the position for greatness.
-      </p>
+            <p class="reveal">
+                but i hated this idea. who decided great things ultimately take time? why should improvement be a process of waiting?
+            </p>
 
-      <p class="reveal">
-        but you can't just settle.
-        <br>you can't settle for "good enough".
-        <br>you can't settle for giving up when things get hard.
-        <br>you can't settle for what's easier or what's comfortable.
-      </p>
+            <p class="reveal">
+                and after much thought, i realized i wasn't bothered by the time itself — it was the feeling of being told to slow down.
+                like my drive was something that made me naïve. and after even more time &amp; thought, this conflict taught me something even more nuanced:
+            </p>
 
-      <p class="reveal">
-        show up consistently. push when things get hard. rest when you need it. stay motivated. ambitious. driven by your goal.
-      </p>
+            <p class="reveal">
+                you really can't rush greatness — waiting is what strengthens you. the patience and discipline needed to listen to your body.
+                it was never about softening ambition — it was about putting yourself in the position for greatness.
+            </p>
 
-      <blockquote class="reveal">
-        “you can't rush greatness — you can't settle for less.”
-      </blockquote>
+            <p class="reveal">
+                but you can't just settle.
+                <br>you can't settle for "good enough".
+                <br>you can't settle for giving up when things get hard.
+                <br>you can't settle for what's easier or what's comfortable.
+            </p>
 
-      <p class="reveal">that has a nicer ring to it.</p>
+            <p class="reveal">
+                show up consistently. push when things get hard. rest when you need it. stay motivated. ambitious. driven by your goal.
+            </p>
 
-      <hr class="reveal">
+            <blockquote class="reveal">
+                “you can't rush greatness — you can't settle for less.”
+            </blockquote>
 
-      <p class="reveal post-end">
-        thanks for making it to the end — i really appreciate it. if you have any thoughts or want to join me on my journey to 
-        greatness, feel free to <a href="https://www.instagram.com/davldlim" target="_blank">check me out</a> on my socials</a>.
-      </p>
-    </article>
-  </main>
+            <p class="reveal">that has a nicer ring to it.</p>
 
-  <div class="social-buttons">
-    <ul>
-      <li><a href="https://www.linkedin.com/in/david-lim-cs" target="_blank">linkedin</a></li>
-      <i class="fa-brands fa-buffer"></i>
-      <li><a href="https://github.com/dav1dddddddd" target="_blank">github</a></li>
-      <i class="fa-brands fa-buffer"></i>
-      <li><a href="https://www.instagram.com/davldlim" target="_blank">instagram</a></li>
-    </ul>
-  </div>
+            <hr class="reveal">
 
-  <script src="../js/theme.js"></script>
+            <p class="reveal post-end">
+                thanks for making it to the end — i really appreciate it. if you have any thoughts or want to join me on my journey to
+                greatness, feel free to <a href="https://www.instagram.com/davldlim" target="_blank" rel="noopener">check me out</a> on my socials.
+            </p>
+        </article>
+    </main>
+
+    <footer class="social-buttons">
+        <ul>
+            <li class="social-linkedin"><a href="https://www.linkedin.com/in/david-lim-cs" target="_blank" rel="noopener">linkedin</a></li>
+            <li class="divider" aria-hidden="true"><i class="fa-brands fa-buffer"></i></li>
+            <li class="social-github"><a href="https://github.com/dav1dddddddd" target="_blank" rel="noopener">github</a></li>
+            <li class="divider" aria-hidden="true"><i class="fa-brands fa-buffer"></i></li>
+            <li class="social-instagram"><a href="https://www.instagram.com/davldlim" target="_blank" rel="noopener">instagram</a></li>
+        </ul>
+    </footer>
+
+    <script src="../js/theme.js"></script>
 </body>
 </html>
